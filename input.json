@@ -1,0 +1,76 @@
+[
+    {
+        "container_id": "CONT001",
+        "event_type": "port_arrival",
+        "timestamp": "2024-11-15T08:30:00Z",
+        "location": "Port of Singapore",
+        "metadata": {
+            "port_code": "SGSIN",
+            "expected_arrival": "2024-11-15T06:00:00Z",
+            "vessel_name": "MSC Gulsun",
+            "voyage_no": "001N"
+        }
+    },
+    {
+        "container_id": "CONT001",
+        "event_type": "customs_clearance",
+        "timestamp": "2024-11-15T12:00:00Z",
+        "location": "Customs, Port of Singapore",
+        "metadata": {
+            "clearance_status": "approved",
+            "clearance_time": 180
+        }
+    },
+    {
+        "container_id": "CONT002",
+        "event_type": "customs_hold",
+        "timestamp": "2024-11-16T10:00:00Z",
+        "location": "Customs, Port of Shanghai",
+        "metadata": {
+            "hold_reason": "documentation_verification",
+            "status": "on_hold",
+            "expected_resolution_hours": 24
+        }
+    },
+    
+    {
+        "container_id": "CONT002",
+        "event_type": "port_departure",
+        "timestamp": "2024-11-17T14:00:00Z",
+        "location": "Port of Shanghai",
+        "metadata": {
+            "port_code": "CNSHA",
+            "vessel_name": "COSCO Shipping Galaxy"
+        }
+    },
+    {
+        "container_id": "CONT003",
+        "event_type": "road_checkpoint",
+        "timestamp": "2024-11-18T09:00:00Z",
+        "location": "NH48 Highway Checkpoint, India",
+        "metadata": {
+            "checkpoint_type": "interstate",
+            "status": "cleared"
+        }
+    },
+    {
+        "container_id": "CONT004",
+        "event_type": "transshipment_arrival",
+        "timestamp": "2024-11-25T06:00:00Z",
+        "location": "Port of Singapore",
+        "metadata": {
+            "port_code": "SGSIN",
+            "previous_vessel": "Pacific Explorer"
+        }
+    },
+    {
+        "container_id": "CONT005",
+        "event_type": "in_transit",
+        "timestamp": "2024-12-01T00:00:00Z",
+        "location": "Indian Ocean",
+        "metadata": {
+            "voyage_status": "at_sea",
+            "last_known_position": "12.5°N 72.0°E"
+        }
+    }
+]
